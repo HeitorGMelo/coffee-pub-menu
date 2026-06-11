@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expresso Raiz Coffee Pub – Café artesanal, sofisticado e acolhedor. Cardápio digital.">
+    <title>Expresso Raiz – Coffee Pub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Overlay do menu lateral -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ===== MENU LATERAL ===== -->
+    <nav class="side-menu" id="sideMenu" aria-label="Menu de navegação">
+        <div class="side-menu-header">
+            <div class="side-logo">
+                <img src="logo café.svg" alt="Expresso Raiz Coffee Pub" class="side-logo-img">
+            </div>
+            <button class="close-menu-btn" id="closeMenu" aria-label="Fechar menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="side-nav-list">
+            <li><a href="#inicio" class="side-nav-link"><i class="fas fa-house"></i><span>Início</span></a></li>
+            <li><a href="#cardapio" class="side-nav-link"><i class="fas fa-mug-hot"></i><span>Cardápio</span></a></li>
+            <li><a href="#sobre" class="side-nav-link"><i class="fas fa-store"></i><span>Sobre Nós</span></a></li>
+            <li><a href="#localizacao" class="side-nav-link"><i class="fas fa-map-location-dot"></i><span>Localização</span></a></li>
+            <li><a href="#contato" class="side-nav-link"><i class="fas fa-envelope"></i><span>Contato</span></a></li>
+        </ul>
+        <div class="side-menu-footer">
+            <p class="side-hours"><i class="fas fa-clock"></i> Seg–Sex: 7h–22h &nbsp;|&nbsp; Sáb–Dom: 8h–23h</p>
+            <div class="side-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <a href="#inicio" class="header-logo" aria-label="Expresso Raiz - Início">
+            <img src="logo café.svg" alt="Expresso Raiz Coffee Pub" class="header-logo-img">
+        </a>
+        <div class="header-spacer" aria-hidden="true"></div>
+    </header>
+
+    <!-- ===== CONTEÚDO PRINCIPAL ===== -->
+    <main>
+
+        <!-- ===== HERO / BANNER ===== -->
+        <section class="hero-section" id="inicio">
+            <div class="hero-card" id="heroCard">
+                <!-- Slide 1 -->
+                <div class="hero-slide active" data-slide="0">
+                    <div class="slide-photo slide-photo-1" style="background-image:url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&h=520&fit=crop&auto=format')">
+                        <div class="photo-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <span class="slide-pretitle">BEM-VINDO AO</span>
+                        <h1 class="slide-title">EXPRESSO<br>RAIZ</h1>
+                        <div class="slide-divider"></div>
+                        <p class="slide-desc">Café de verdade.<br>Conversas reais.<br>Momentos que ficam.</p>
+                        <a href="#sobre" class="btn-hero">CONHEÇA NOSSO PUB <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="hero-slide" data-slide="1">
+                    <div class="slide-photo slide-photo-2" style="background-image:url('https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&h=520&fit=crop&auto=format')">
+                        <div class="photo-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <span class="slide-pretitle">GRÃOS SELECIONADOS</span>
+                        <h1 class="slide-title">NOSSOS<br>CAFÉS</h1>
+                        <div class="slide-divider"></div>
+                        <p class="slide-desc">Do campo à xícara,<br>com paixão e cuidado<br>em cada detalhe.</p>
+                        <a href="#cardapio" class="btn-hero">VER CARDÁPIO <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="hero-slide" data-slide="2">
+                    <div class="slide-photo slide-photo-3" style="background-image:url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&h=520&fit=crop&auto=format')">
+                        <div class="photo-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <span class="slide-pretitle">AMBIENTE ÚNICO</span>
+                        <h1 class="slide-title">SEU<br>MOMENTO</h1>
+                        <div class="slide-divider"></div>
+                        <p class="slide-desc">Um espaço pensado<br>para desacelerar<br>e saborear cada instante.</p>
+                        <a href="#sobre" class="btn-hero">NOSSA HISTÓRIA <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Indicadores do slider -->
+                <div class="hero-dots" id="heroDots">
+                    <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+                    <button class="dot" data-index="1" aria-label="Slide 2"></button>
+                    <button class="dot" data-index="2" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== NAVEGAÇÃO RÁPIDA ===== -->
+        <section class="quick-nav-section">
+            <div class="quick-nav-grid">
+                <a href="#cardapio" class="quick-item" data-filter="todos">
+                    <div class="quick-icon-wrap">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <span class="quick-label">CARDÁPIO</span>
+                </a>
+                <a href="#cardapio" class="quick-item" data-filter="geladas">
+                    <div class="quick-icon-wrap">
+                        <i class="fas fa-glass-water"></i>
+                    </div>
+                    <span class="quick-label">BEBIDAS</span>
+                </a>
+                <a href="#cardapio" class="quick-item" data-filter="doces">
+                    <div class="quick-icon-wrap">
+                        <i class="fas fa-cake-candles"></i>
+                    </div>
+                    <span class="quick-label">DOCES</span>
+                </a>
+                <a href="#localizacao" class="quick-item">
+                    <div class="quick-icon-wrap">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <span class="quick-label">LOCALIZAÇÃO</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== DESTAQUES ===== -->
+        <section class="destaques-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">DESTAQUES</h2>
+                    <a href="#cardapio" class="ver-todos-link">VER TODOS <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="destaques-scroll" id="destaquesScroll">
+                    <!-- Card 1 -->
+                    <div class="destaque-card">
+                        <div class="destaque-img img-cafe-coado" style="background-image:url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop&auto=format')">
+                            <span class="produto-badge badge-popular">POPULAR</span>
+                        </div>
+                        <div class="destaque-body">
+                            <h3 class="destaque-name">CAFÉ COADO ESPECIAL</h3>
+                            <p class="destaque-desc">Café 100% arábica, leve e equilibrado.</p>
+                            <span class="destaque-price">R$ 12,50</span>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="destaque-card">
+                        <div class="destaque-img img-cold-brew" style="background-image:url('https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop&auto=format')">
+                            <span class="produto-badge badge-novo">NOVO</span>
+                        </div>
+                        <div class="destaque-body">
+                            <h3 class="destaque-name">COLD BREW</h3>
+                            <p class="destaque-desc">Extração a frio que realça sabor e suavidade.</p>
+                            <span class="destaque-price">R$ 16,90</span>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="destaque-card">
+                        <div class="destaque-img img-bolo-choco" style="background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop&auto=format')">
+                        </div>
+                        <div class="destaque-body">
+                            <h3 class="destaque-name">BOLO DE CHOCOLATE</h3>
+                            <p class="destaque-desc">Fofinho e intenso, do jeito que a gente ama.</p>
+                            <span class="destaque-price">R$ 13,90</span>
+                        </div>
+                    </div>
+                    <!-- Card 4 (extra para scroll) -->
+                    <div class="destaque-card">
+                        <div class="destaque-img img-cappuccino" style="background-image:url('https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&h=300&fit=crop&auto=format')">
+                            <span class="produto-badge badge-popular">POPULAR</span>
+                        </div>
+                        <div class="destaque-body">
+                            <h3 class="destaque-name">CAPPUCCINO</h3>
+                            <p class="destaque-desc">Cremoso e aveludado, perfeito a qualquer hora.</p>
+                            <span class="destaque-price">R$ 14,90</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CARDÁPIO COMPLETO ===== -->
+        <section class="cardapio-section" id="cardapio">
+            <div class="section-container">
+                <h2 class="section-title cardapio-titulo">CARDÁPIO</h2>
+                <div class="filter-tabs" id="filterTabs" role="tablist">
+                    <button class="filter-tab active" data-cat="todos" role="tab" aria-selected="true">Todos</button>
+                    <button class="filter-tab" data-cat="cafes" role="tab" aria-selected="false">Cafés</button>
+                    <button class="filter-tab" data-cat="geladas" role="tab" aria-selected="false">Bebidas Geladas</button>
+                    <button class="filter-tab" data-cat="doces" role="tab" aria-selected="false">Doces</button>
+                    <button class="filter-tab" data-cat="salgados" role="tab" aria-selected="false">Salgados</button>
+                </div>
+                <div class="menu-grid" id="menuGrid" role="tabpanel">
+                    <!-- Gerado pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SOBRE NÓS ===== -->
+        <section class="sobre-section" id="sobre">
+            <div class="section-container">
+                <div class="sobre-content">
+                    <div class="sobre-image-wrap">
+                        <div class="sobre-image-bg"></div>
+                    </div>
+                    <div class="sobre-text">
+                        <span class="sobre-subtitulo">NOSSA HISTÓRIA</span>
+                        <h2 class="sobre-titulo">Uma Xícara de<br><em>Paixão e Tradição</em></h2>
+                        <p>O Expresso Raiz nasceu de um sonho simples: criar um lugar onde o café fosse mais do que uma bebida — fosse uma experiência completa.</p>
+                        <p>Selecionamos apenas grãos especiais de origem controlada, torrados artesanalmente com técnica e afeto. Cada xícara é preparada com atenção a cada detalhe, do preparo ao serviço.</p>
+                        <p>Nosso ambiente foi pensado para ser um refúgio urbano — um espaço onde tempo desacelera, conversas fluem e momentos se tornam memórias.</p>
+                        <div class="sobre-stats">
+                            <div class="stat">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Café arábica</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num">4.9★</span>
+                                <span class="stat-label">Avaliação média</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== LOCALIZAÇÃO ===== -->
+        <section class="localizacao-section" id="localizacao">
+            <div class="section-container">
+                <h2 class="section-title localizacao-titulo">COMO NOS ENCONTRAR</h2>
+                <div class="localizacao-content">
+                    <div class="mapa-wrap">
+                        <iframe
+                            title="Mapa de localização do Expresso Raiz"
+                            src="https://maps.google.com/maps?q=Expresso+Raiz+Caf%C3%A9%2C+R.+C%C3%B4nego+Ramiro%2C+Jundiai%2C+Anapolis%2C+GO&output=embed&z=16&hl=pt"
+                            width="100%"
+                            height="280"
+                            loading="lazy"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="info-local">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <strong>Endereço</strong>
+                                <p>R. Cônego Ramiro - Jundiaí<br>Anápolis – GO, 75140-110</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <strong>Horários</strong>
+                                <p>Segunda a Sexta: 7h às 22h<br>Sábado e Domingo: 8h às 23h</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <strong>Telefone</strong>
+                                <p>(62) 9 9372-1570</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fab fa-instagram"></i></div>
+                            <div>
+                                <strong>Instagram</strong>
+                                <p>@expressoraiz</p>
+                            </div>
+                        </div>
+                        <a href="https://www.google.com/maps/place/Expresso+Raiz+Caf%C3%A9/data=!4m2!3m1!1s0x0:0x6a4d4ec8d2f94021?sa=X&ved=1t:2428&ictx=111" target="_blank" rel="noopener noreferrer" class="btn-rota">
+                            <i class="fas fa-route"></i> Como Chegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contato">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="logo café.svg" alt="Expresso Raiz Coffee Pub" class="footer-logo-img">
+            </div>
+            <nav class="footer-nav" aria-label="Links do rodapé">
+                <a href="#inicio">Início</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#localizacao">Localização</a>
+            </nav>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <div class="footer-contact">
+                <span><i class="fas fa-phone"></i> (62) 9 9372-1570</span>
+                <span><i class="fas fa-map-marker-alt"></i> R. Cônego Ramiro - Jundiaí, Anápolis – GO</span>
+            </div>
+            <p class="footer-copy">© 2026 Expresso Raiz Coffee Pub. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ===== BARRA INFERIOR (MOBILE) ===== -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Navegação principal">
+        <a href="#inicio" class="bnav-item active" data-section="inicio">
+            <div class="bnav-icon-wrap">
+                <i class="fas fa-house"></i>
+            </div>
+            <span>Início</span>
+        </a>
+        <a href="#cardapio" class="bnav-item" data-section="cardapio">
+            <div class="bnav-icon-wrap">
+                <i class="fas fa-mug-hot"></i>
+            </div>
+            <span>Cardápio</span>
+        </a>
+        <a href="#localizacao" class="bnav-item" data-section="localizacao">
+            <div class="bnav-icon-wrap">
+                <i class="fas fa-location-dot"></i>
+            </div>
+            <span>Localização</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
