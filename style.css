@@ -309,51 +309,56 @@ ul { list-style: none; }
 /* ============================================================
    NAVEGAÇÃO RÁPIDA
    ============================================================ */
-.quick-nav-section { padding: 20px 16px; }
+.quick-nav-section { padding: 16px 12px; }
 .quick-nav-grid {
     display: grid; grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    max-width: 480px;
-    margin: 0 auto;
+    gap: 8px;
 }
 .quick-item {
     background: var(--branco);
     border-radius: var(--radius);
-    padding: 14px 6px 12px;
+    padding: 12px 2px 10px;
     display: flex; flex-direction: column;
-    align-items: center; gap: 8px;
+    align-items: center; gap: 6px;
     box-shadow: var(--sombra-s);
     border: 1px solid rgba(166,85,58,.08);
     transition: transform var(--trans), box-shadow var(--trans);
-    aspect-ratio: 1;
     justify-content: center;
+    overflow: hidden;
+    min-height: 72px;
 }
 .quick-item:hover, .quick-item:focus-visible {
     transform: translateY(-3px);
     box-shadow: var(--sombra-m);
 }
 .quick-icon-wrap {
-    width: 42px; height: 42px;
-    border-radius: 12px;
+    width: 36px; height: 36px;
+    border-radius: 10px;
     display: flex; align-items: center; justify-content: center;
     transition: background var(--trans), color var(--trans);
+    flex-shrink: 0;
 }
-.quick-icon-wrap i { font-size: 19px; color: var(--terracota); }
+.quick-icon-wrap i { font-size: 17px; color: var(--terracota); }
 .quick-item:hover .quick-icon-wrap {
     background: var(--terracota);
 }
 .quick-item:hover .quick-icon-wrap i { color: white; }
 .quick-label {
-    font-size: 9px; font-weight: 700;
-    letter-spacing: .14em; color: var(--cafe);
+    font-size: 8px; font-weight: 700;
+    letter-spacing: .03em; color: var(--cafe);
     text-align: center; text-transform: uppercase;
+    line-height: 1.25;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    width: 100%;
+    padding: 0 3px;
 }
 
 /* ============================================================
    DESTAQUES
    ============================================================ */
 .destaques-section { padding: 0 0 24px; }
-.section-container { padding: 0 16px; }
+.section-container { padding: 0 16px; width: 100%; box-sizing: border-box; }
 .section-header {
     display: flex; align-items: baseline;
     justify-content: space-between;
@@ -804,10 +809,10 @@ ul { list-style: none; }
     .btn-hero { font-size: 11px; padding: 10px 18px; }
     .slide-content { padding: 28px 22px 28px 18px; gap: 8px; }
     .quick-nav-section { padding: 28px 40px; max-width: 1100px; margin: 0 auto; }
-    .quick-item { padding: 18px 8px 16px; }
-    .quick-icon-wrap { width: 52px; height: 52px; }
-    .quick-icon-wrap i { font-size: 23px; }
-    .quick-label { font-size: 10.5px; }
+    .quick-item { padding: 18px 8px 16px; min-height: 90px; }
+    .quick-icon-wrap { width: 48px; height: 48px; }
+    .quick-icon-wrap i { font-size: 22px; }
+    .quick-label { font-size: 10px; letter-spacing: .08em; }
     .destaques-section { padding: 0 0 32px; }
     .destaques-scroll { padding: 4px 40px 12px; gap: 16px; }
     .destaque-card { flex: 0 0 220px; }
